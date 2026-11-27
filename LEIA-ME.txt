@@ -1,0 +1,4 @@
+CRÔNICAS DA BRUMA — REINOS PERDIDOS 3.1
+
+GitHub Pages: Settings > Pages > Deploy from a branch > main > / (root) > Save.
+Abra o site HTTPS no Chrome Android para instalar. O progresso é local; exporte o save antigo e importe no site. Após o primeiro carregamento completo, o service worker permite jogar offline.
